@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(0, 103, 177, 0.14), transparent 28%),
+    linear-gradient(135deg, #f7fbff 0%, #edf4f8 50%, #ffffff 100%);
+}
+
+.react-flow__node {
+  font-family: Aptos, Segoe UI, sans-serif;
+  visibility: visible !important;
+}
+
+.react-flow__attribution {
+  opacity: 0.35;
+}
